@@ -321,8 +321,8 @@ EN_PLUS_2026_12_07 = {
     # Déjà dans ATLAS : vidéo rattachée à la fiche existante, pas de nouvelle fiche.
     "sauce_tartare": [V("doscolafries", "7697668755345739041"), V("doscolafries", "7674587766176664865")],  # Long Fish Quick, Filet-o-Fish : variantes de tartare
     "mayonnaise": [V("ammey.food", "7421948706389380384")],  # Raising Cane's sauce : base mayo + ail, déjà couvert par mayo + herbes
-    "yassa_poulet": [V("ammey.food", "7439036993134202144")],
-    "tagine_poulet_olives": [V("ammey.food", "7452398735688011030"), V("ammey.food", "7477247753098218774")],
+    "poulet_yassa": [V("ammey.food", "7439036993134202144")],
+    "tajine_poulet_olives": [V("ammey.food", "7452398735688011030"), V("ammey.food", "7477247753098218774")],
     "poule_au_pot": [V("chesterfoodies", "7714727276365073703")],  # porc dans la farce : poule au pot déjà sans porc dans ATLAS
     "chili_con_carne": [V("chesterfoodies", "7713159022454607143")],  # même titre que la fiche déjà existante
 }

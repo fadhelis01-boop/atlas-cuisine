@@ -349,3 +349,16 @@ EN_PLUS_2026_11_20 = {
 }
 for _k, _v in EN_PLUS_2026_11_20.items():
     EN_PLUS[_k] = EN_PLUS.get(_k, []) + [u for u in _v if u not in EN_PLUS.get(_k, [])]
+
+# lot 1 du 07/12/2026 : EN_PLUS défini dans recipes_v7_tiktok_2026_12_07.py (via le helper V() qui renvoie des
+# tuples (auteur, url)) mais jamais fusionné ici avant le 08/12/2026 - gap corrigé.
+from recipes_v7_tiktok_2026_12_07 import EN_PLUS_2026_12_07 as _E1
+for _k, _v in _E1.items():
+    _urls = [x[1] if isinstance(x, tuple) else x for x in _v]
+    EN_PLUS[_k] = EN_PLUS.get(_k, []) + [u for u in _urls if u not in EN_PLUS.get(_k, [])]
+
+# lot 2 du 07/12/2026 (profils créateurs explorés le 08/12/2026)
+from recipes_v7_tiktok_2026_12_07_lot2 import EN_PLUS_2026_12_07_LOT2 as _E2
+for _k, _v in _E2.items():
+    _urls = [x[1] if isinstance(x, tuple) else x for x in _v]
+    EN_PLUS[_k] = EN_PLUS.get(_k, []) + [u for u in _urls if u not in EN_PLUS.get(_k, [])]
