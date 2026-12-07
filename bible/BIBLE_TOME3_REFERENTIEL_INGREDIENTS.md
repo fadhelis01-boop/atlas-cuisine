@@ -257,6 +257,7 @@
 | Chèvre (frais, bûche) | LA | ANIM? | 🟢 | |
 | Camembert / brie | LA | ANIM? | 🟢 | Croûte comestible |
 | Roquefort / bleu | LA | ANIM? | 🟢 | |
+| Gorgonzola | LA | ANIM? | 🟢 | |
 | Reblochon / raclette / mont-d'or | LA | ANIM? | 🟢 | |
 | Cantal / saint-nectaire / tomme | LA | ANIM? | 🟢 | |
 | Fromage à tartiner / fondu | LA | ANIM? | 🟢 | Additifs fréquents |
@@ -502,6 +503,7 @@
 | Baguette tradition | GL | — | 🟢 | Rassie → chapelure |
 | Pain de campagne / complet | GL | — | 🟢 | |
 | Pain de mie | GL, LA?, OE? | — | 🟢 | Additifs fréquents |
+| Pain d'épices | GL, OE? | — | 🟢 | Lie certains mijotés du Nord (carbonade) |
 | Brioche | GL, LA, OE | — | 🟢 | |
 | Pain pita / libanais | GL | — | 🟢 | |
 | Naan | GL, LA?, OE? | — | 🟡 | |
@@ -520,6 +522,7 @@
 | Boudoirs / biscuits cuillère | GL, OE | — | 🟢 | |
 | Pâtes sèches (spaghetti, penne…) | GL | — | 🟢 | Eau de cuisson amidonnée → sauce |
 | Pâtes fraîches aux œufs | GL, OE | — | 🟢 | |
+| Ravioles fraîches (du Dauphiné ou autres) | GL, OE, LA | — | 🟢 | |
 | Gnocchi | GL, OE?, LA? | — | 🟢 | |
 | Lasagnes | GL, OE? | — | 🟢 | |
 | Pâtes sans gluten | — | — | 🟡 | Riz/maïs/légumineuses |
@@ -779,6 +782,7 @@
 |---|---|---|---|---|
 | Vin rouge | SU | **ALC** | 🟢 | Jus de raisin rouge + vinaigre de vin (ou balsamique) |
 | Vin blanc | SU | **ALC** | 🟢 | Bouillon + jus de citron ; verjus |
+| Vin jaune (Jura) | SU | **ALC** | 🟡 | Bouillon + jus de citron ; verjus |
 | Vin rosé | SU | **ALC** | 🟢 | Jus de raisin + citron |
 | Vin moelleux / liquoreux | SU | **ALC** | 🟡 | Jus de raisin blanc réduit + miel |
 | Champagne / crémant / mousseux | SU | **ALC** | 🟢 | Jus de pomme pétillant / eau gazeuse citronnée |

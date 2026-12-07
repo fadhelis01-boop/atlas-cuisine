@@ -71,6 +71,7 @@ D2 = {
 "Chèvre (frais, bûche)": ("goat cheese log", "Fromages de lait de chèvre.", "Salade de chèvre chaud, tartes, quiches.", "4-9"),
 "Camembert / brie": ("camembert", "Fromages à croûte fleurie.", "Camembert rôti ; ⚠️ lait cru : femmes enceintes.", ""),
 "Roquefort / bleu": ("roquefort blue cheese", "Fromages à pâte persillée.", "Sauce au roquefort, salades, poires.", ""),
+"Gorgonzola": ("gorgonzola blue cheese", "Fromage italien à pâte persillée, plus crémeux que le roquefort.", "Sauce pour pâtes, polenta, poires.", ""),
 "Reblochon / raclette / mont-d'or": ("reblochon cheese", "Fromages savoyards et jurassiens fondants.", "Tartiflette, raclette, mont-d'or au four.", "9-3"),
 "Cantal / saint-nectaire / tomme": ("cantal cheese", "Fromages d'Auvergne.", "Truffade, aligot (tome fraîche).", ""),
 "Fromage à tartiner / fondu": ("cream cheese", "Fromage frais type Philadelphia ou fondu.", "Cheesecake, bagels.", ""),
