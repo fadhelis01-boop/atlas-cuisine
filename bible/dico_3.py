@@ -193,6 +193,7 @@ D3 = {
 "Chapelure": ("breadcrumbs", "Pain sec mixé.", "Maison avec le pain rassis.", ""),
 "Biscottes": ("rusks", "Pain grillé sec.", "En chapelure, petits-déjeuners.", ""),
 "Biscuits (spéculoos, sablés)": ("speculoos biscuits", "Biscuits secs.", "Fonds de cheesecake, verrines.", ""),
+"Biscuits au cacao (type petit-beurre cacaoté)": ("chocolate wafer biscuits", "Biscuits secs au cacao, pas du chocolat pur.", "Blackout cake sans cuisson, fonds de gâteaux froids.", ""),
 "Boudoirs / biscuits cuillère": ("ladyfingers", "Biscuits légers.", "Tiramisu, charlottes.", ""),
 "Pâtes sèches (spaghetti, penne…)": ("dry pasta", "Pâtes de blé dur.", "Voir « cuire les pâtes al dente ».", ""),
 "Pâtes fraîches aux œufs": ("fresh egg pasta", "Pâtes aux œufs, cuisson courte.", "Tagliatelles, raviolis.", ""),

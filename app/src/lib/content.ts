@@ -90,7 +90,10 @@ export const FETES: Fete[] = [
     month: 12,
     tag: "Noël",
     traditions: "Réveillon, plats mijotés ou rôtis, entrées festives, bûche ou desserts au chocolat.",
-    ideas: ["accras_morue", "boeuf_bourguignon", "gratin_dauphinois", "veloute_potiron", "mousse_chocolat", "jus_gingembre"],
+    ideas: [
+      "huitres_ouverture_degustation", "foie_gras_mi_cuit", "accras_morue", "chapon_farci_marrons", "boeuf_bourguignon",
+      "gratin_dauphinois", "buche_chocolat", "nougat_blanc_maison", "vin_chaud_sans_alcool",
+    ],
   },
   {
     name: "Anniversaire",

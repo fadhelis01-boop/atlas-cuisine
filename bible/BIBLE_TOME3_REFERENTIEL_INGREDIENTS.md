@@ -89,6 +89,8 @@
 | Ailes de poulet | — | — | 🟢 | Bouts d'ailes → bouillon |
 | Foies / gésiers de volaille | — | — | 🟡 | |
 | Dinde (escalope, cuisse, filet) | — | — | 🟢 | |
+| Dinde entière | — | — | 🟢 | Carcasse → bouillon |
+| Chapon | — | — | 🟠 | Jeune coq castré engraissé, volaille de fête française ; à défaut, poularde ou dinde entière |
 | Canard : magret, cuisse | — | — | 🟢 | Graisse → pommes de terre, confit |
 | Canard entier / carcasse | — | — | 🟡 | |
 | Foie gras de canard cru | — | — | 🟠 | Lobe cru à déveiner ; mi-cuit en terrine ou poêlé |
@@ -519,6 +521,7 @@
 | Panko | GL | — | 🟡 | |
 | Biscottes | GL | — | 🟢 | |
 | Biscuits (spéculoos, sablés) | GL, LA?, OE?, FC? | — | 🟢 | |
+| Biscuits au cacao (type petit-beurre cacaoté) | GL, LA?, OE? | — | 🟢 | |
 | Boudoirs / biscuits cuillère | GL, OE | — | 🟢 | |
 | Pâtes sèches (spaghetti, penne…) | GL | — | 🟢 | Eau de cuisson amidonnée → sauce |
 | Pâtes fraîches aux œufs | GL, OE | — | 🟢 | |

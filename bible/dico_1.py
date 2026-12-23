@@ -41,6 +41,8 @@ D1 = {
 "Ailes de poulet": ("chicken wings", "Ailes entières ou en manchons.", "Frites, laquées, au four ; parfaites à l'apéritif.", ""),
 "Foies / gésiers de volaille": ("chicken livers", "Abats de volaille.", "Foies poêlés, pâté, farces ; gésiers confits en salade landaise.", ""),
 "Dinde (escalope, cuisse, filet)": ("turkey breast", "Volaille maigre au goût doux.", "Remplace le veau dans les escalopes ; rôtie à Noël.", ""),
+"Dinde entière": ("whole turkey", "Volaille entière, souvent farcie pour les fêtes.", "Rôtie à Noël ou Thanksgiving, carcasse en bouillon.", ""),
+"Chapon": ("capon", "Jeune coq castré et engraissé : chair plus tendre et plus grasse qu'une poularde.", "Rôti de Noël, souvent farci aux marrons.", ""),
 "Canard : magret, cuisse": ("duck breast magret", "Magret = filet du canard gras ; cuisse = à confire.", "Magret côté peau d'abord ; cuisses confites ou braisées.", ""),
 "Canard entier / carcasse": ("whole duck", "Canard entier ou sa carcasse.", "Rôti à l'orange ; carcasse pour un bouillon puissant.", ""),
 "Foie gras de canard cru": ("raw duck foie gras lobe", "Lobe cru de foie de canard gras, à déveiner avant cuisson.", "Mi-cuit en terrine au four, ou poêlé minute en tranches épaisses.", "11-1"),

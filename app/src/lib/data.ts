@@ -12,7 +12,11 @@ import type { CatalogueEntry, ImportEntry, IngredientRef, Leftover, MacroId, Rec
 export const INGREDIENTS = ingredientsJson as unknown as Record<string, IngredientRef>;
 // Démarrage léger (audit dév/UX 2026-10-21 §2.1) : l'index (cartes, recherche, moteur, planificateur) est lu en JSON.parse,
 // deux fois plus rapide qu'un littéral JavaScript ; le détail d'une fiche arrive juste après le premier affichage.
-const DETAIL_EMPTY = { steps: [] as string[], intro: "", videos: [] as Recipe["videos"], tips: [] as string[], equipment: "", storage: "", source: "", verified: "" };
+const DETAIL_EMPTY = {
+  steps: [] as string[], intro: "", videos: [] as Recipe["videos"], tips: [] as string[], equipment: "", storage: "", source: "", verified: "",
+  // drinksAlcohol/drinksNoAlcohol (23/12/2026) : vides tant que le détail n'est pas chargé, jamais lus par une liste/un filtre
+  drinksAlcohol: [] as string[], drinksNoAlcohol: [] as string[],
+};
 // Ingrédients de l'index en tableaux [réf., poids, facultatif?, allergènes du libellé?] : la réf. est le rang de l'ingrédient dans
 // ingredients.json (même ordre de clés), sauf « SUB:… » et null. Quantité et libellé arrivent avec le détail (mergeDetails) ;
 // en attendant, le libellé est le nom de l'ingrédient (assez pour les rangées de l'accueil et les filtres).
@@ -80,7 +84,7 @@ export function useImportLibrary(): ImportEntry[] {
 
 export const RECIPE_BY_ID: Record<string, Recipe> = Object.fromEntries(RECIPES.map((r) => [r.id, r]));
 
-type Detail = Partial<Pick<Recipe, "steps" | "intro" | "videos" | "tips" | "equipment" | "storage" | "credit" | "kidHelp" | "source" | "verified" | "prot">> & { lines?: [string, string][] };
+type Detail = Partial<Pick<Recipe, "steps" | "intro" | "videos" | "tips" | "equipment" | "storage" | "credit" | "kidHelp" | "source" | "verified" | "prot" | "drinksAlcohol" | "drinksNoAlcohol">> & { lines?: [string, string][] };
 // Démarrage léger, suite (audit dév senior 21/11/2026 §1) : le détail de 1600+ fiches ne se télécharge plus en un seul
 // bloc de 2 Mo qui bloquait l'affichage de n'importe quelle fiche le temps de recevoir les étapes des 1600 autres.
 // Il est coupé en 12 lots (export_app_data.py, même fonction de répartition `shardOf`) ; une fiche ne charge que le
