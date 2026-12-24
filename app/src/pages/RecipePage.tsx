@@ -26,7 +26,7 @@ import Leftovers from "../components/Leftovers";
 import OriginMap from "../components/OriginMap";
 import type { Recipe } from "../lib/types";
 import { ACCORDS, EVIN, SECURITE_ENFANTS } from "../lib/content";
-import { Cover, DietBadges, Page, Section } from "../components/ui";
+import { Cover, DietBadges, Empty, Page, Section } from "../components/ui";
 import type { RecipeLine } from "../lib/types";
 import { safeHref, safeUrl } from "../lib/safe";
 import { cookHref } from "../lib/nav";
@@ -329,9 +329,22 @@ export default function RecipePage({ id, q }: { id: string; q: URLSearchParams }
   }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   const v = useMemo(() => (r ? verdict(r, p) : null), [r, p]);
   if (!r || !v)
+    // audit amateur numérique 24/12/2026 §3 : même traitement que la recherche sans résultat (une phrase
+    // rassurante + des chemins de secours) plutôt qu'une page vide — un lien périmé ou une faute de frappe
+    // dans l'adresse ne doit pas laisser la personne sans suite.
     return (
       <Page title="Recette introuvable" back="/explorer">
-        {null}
+        <Empty>
+          Cette fiche n'existe plus ou a changé de nom.
+          <div className="links">
+            <a className="btn" href={href("/recherche")}>
+              Chercher une recette
+            </a>
+            <a className="btn ghost" href={href("/")}>
+              Retour à l'accueil
+            </a>
+          </div>
+        </Empty>
       </Page>
     );
 

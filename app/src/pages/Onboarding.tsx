@@ -98,7 +98,8 @@ export default function Onboarding() {
       <h2 className="h3 ob-sub">Pour combien cuisines-tu ?</h2>
       <Household compact />
       <p className="small">
-        Halal : choisis « sans porc » et « sans alcool ». Tout se change ensuite dans <strong>Profil</strong> (équipement, mode strict). Ces informations restent sur ton téléphone.
+        Halal : choisis « sans porc » et « sans alcool ». Tout se change ensuite dans <strong>Profil</strong> (ton équipement de cuisine, et si tu veux exclure aussi les recettes
+        douteuses). Ces informations restent sur ton téléphone.
       </p>
       <button className="btn big ob-go" onClick={done}>
         Voir les recettes

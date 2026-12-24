@@ -4,7 +4,7 @@ import { Icon } from "../components/icons";
 import { ZONE_LABEL, detectZone } from "../lib/season";
 import { useEffect, useRef, useState } from "react";
 import { ALLERGENS, RECIPES } from "../lib/data";
-import { Page, Section } from "../components/ui";
+import { LazyDetails, Page, Section } from "../components/ui";
 import { IMAGES, PUBLISHED_AVIF, PUBLISHED_WEBP, loadMoreImages, supportsAvif } from "../components/photo";
 import { href } from "../lib/router";
 import { type State, exportData, readBackup, resetAll, restoreBackup, setState, useStore } from "../lib/store";
@@ -499,11 +499,15 @@ export default function Profil() {
         )}
         {msg && <p role="status">{msg}</p>}
       </Section>
-      <Section title="Sur cet appareil">
-        <DeviceInfo />
-      </Section>
-      <Section title="Journal des erreurs">
-        <ErrorLog />
+      <Section title="Informations techniques">
+        {/* audit amateur numérique 24/12/2026 §1 : repliées par défaut et nommées clairement, pour ne pas donner
+            l'impression d'un souci ou d'une appli « pour les développeurs » à qui tombe dessus par hasard. */}
+        <LazyDetails summary="Sur cet appareil (pour aider à améliorer ATLAS, pas obligatoire)">
+          <DeviceInfo />
+        </LazyDetails>
+        <LazyDetails summary="Journal des erreurs (pour aider à améliorer ATLAS, pas obligatoire)">
+          <ErrorLog />
+        </LazyDetails>
       </Section>
       <Section title="À propos">
         <p className="small">

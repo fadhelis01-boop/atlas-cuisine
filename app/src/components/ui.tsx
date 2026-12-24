@@ -143,9 +143,29 @@ export function DietBadges({ r, v, lines }: { r: Recipe; v?: Verdict; lines?: Re
   return <div className="badges">{out}</div>;
 }
 
+// audit amateur numérique 24/12/2026 §4 : le cœur « favoris » n'a jamais de mot écrit à côté (juste un texte caché
+// pour lecteurs d'écran) — une légende visible, une seule fois, sur la toute première carte rencontrée.
+const FAV_HINT_KEY = "atlas-fav-hint-seen";
+let favHintTaken = false; // une seule carte à la fois, même si plusieurs grilles se montent ensemble
+function useFavHint(): boolean {
+  const [show] = useState(() => {
+    if (favHintTaken) return false;
+    try {
+      if (localStorage.getItem(FAV_HINT_KEY)) return false;
+      localStorage.setItem(FAV_HINT_KEY, "1");
+    } catch {
+      return false; // stockage indisponible (navigation privée…) : pas de légende plutôt qu'une erreur
+    }
+    favHintTaken = true;
+    return true;
+  });
+  return show;
+}
+
 export function RecipeCard({ r, note }: { r: Recipe; note?: ReactNode }) {
   const p = useProfile();
   const fav = useStore((s) => s.favorites.includes(r.id));
+  const showFavHint = useFavHint();
   const kidsLove = useStore((s) => s.journal?.[r.id]?.kids === "oui");
   const v = verdict(r, p);
   return (
@@ -181,6 +201,11 @@ export function RecipeCard({ r, note }: { r: Recipe; note?: ReactNode }) {
           {note}
         </div>
       </a>
+      {showFavHint && (
+        <span className="fav-hint" aria-hidden="true">
+          ♥ = garder dans mes favoris
+        </span>
+      )}
       <button
         className={`fav ${fav ? "on" : ""}`}
         onClick={() => toggleFavorite(r.id)}

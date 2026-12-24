@@ -3,7 +3,7 @@ import { aTester, PROTOCOLE } from "../lib/aTester";
 import { RECIPE_BY_ID } from "../lib/data";
 import { href } from "../lib/router";
 import { getState, setState, useStore } from "../lib/store";
-import { Empty, Grid, Page, RecipeCard, Section } from "../components/ui";
+import { Empty, Grid, LazyDetails, Page, RecipeCard, Section } from "../components/ui";
 import { safeHref } from "../lib/safe";
 
 export default function Biblio() {
@@ -108,21 +108,25 @@ export default function Biblio() {
           <Empty>Après avoir cuisiné (mode cuisine, dernière étape) ou sur une fiche, remplis « Mon carnet ».</Empty>
         )}
       </Section>
-      <Section title={`À tester en priorité (${prio.filter((r) => journal[r.id]).length}/${prio.length})`}>
-        <p className="small">Les 30 plats que « Ma semaine » propose le plus souvent. Les essayer d'abord corrige les fiches qui servent le plus.</p>
-        <ol className="small">
-          {PROTOCOLE.map((t) => (
-            <li key={t}>{t}</li>
-          ))}
-        </ol>
-        <ul className="links-list">
-          {prio.map((r) => (
-            <li key={r.id}>
-              <a href={href(`/recette/${r.id}`)}>{r.title}</a>{" "}
-              {journal[r.id] ? <span className="ok-text">· essayé{journal[r.id].rating ? ` (${journal[r.id].rating}/5)` : ""}</span> : <span className="meta">· à essayer</span>}
-            </li>
-          ))}
-        </ul>
+      {/* audit amateur numérique 24/12/2026 §1 : protocole de relecture pro du propriétaire d'ATLAS, replié par
+          défaut et nommé clairement « optionnel » pour ne pas se mélanger aux vrais favoris/carnet/menus. */}
+      <Section title="Aider à corriger les fiches (optionnel)">
+        <LazyDetails summary={`À tester en priorité (${prio.filter((r) => journal[r.id]).length}/${prio.length})`}>
+          <p className="small">Les 30 plats que « Ma semaine » propose le plus souvent. Les essayer d'abord corrige les fiches qui servent le plus.</p>
+          <ol className="small">
+            {PROTOCOLE.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ol>
+          <ul className="links-list">
+            {prio.map((r) => (
+              <li key={r.id}>
+                <a href={href(`/recette/${r.id}`)}>{r.title}</a>{" "}
+                {journal[r.id] ? <span className="ok-text">· essayé{journal[r.id].rating ? ` (${journal[r.id].rating}/5)` : ""}</span> : <span className="meta">· à essayer</span>}
+              </li>
+            ))}
+          </ul>
+        </LazyDetails>
       </Section>
       <Section title={`Menus (${menus.length})`}>
         {menus.length ? (
