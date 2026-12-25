@@ -362,3 +362,9 @@ from recipes_v7_tiktok_2026_12_07_lot2 import EN_PLUS_2026_12_07_LOT2 as _E2
 for _k, _v in _E2.items():
     _urls = [x[1] if isinstance(x, tuple) else x for x in _v]
     EN_PLUS[_k] = EN_PLUS.get(_k, []) + [u for u in _urls if u not in EN_PLUS.get(_k, [])]
+
+# lot 5 du 07/12/2026 (reprise des créateurs restants le 25/12/2026, navigateur connecté)
+from recipes_v7_tiktok_2026_12_07_lot5 import EN_PLUS_2026_12_07_LOT5 as _E5
+for _k, _v in _E5.items():
+    _urls = [x[1] if isinstance(x, tuple) else x for x in _v]
+    EN_PLUS[_k] = EN_PLUS.get(_k, []) + [u for u in _urls if u not in EN_PLUS.get(_k, [])]
